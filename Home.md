@@ -19,3 +19,5 @@
 余不知矣。  
 唯知于心中方寸之地，自得其乐，此生亦足  
 矣。  
+
+![架构图](http://assets.processon.com/chart_image/621c3afd1efad40767350553.png)
